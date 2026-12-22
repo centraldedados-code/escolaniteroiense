@@ -1,0 +1,79 @@
+{
+ "excluir": [
+  "/98_DUPLICADOS_PARA_EXCLUIR/",
+  "FOTO_20261217_101\\.jpg",
+  "/0[1-3]_(FICHA_DE_INSCRICAO|LISTA_DE_MATRICULADOS|DIARIO_DE_CLASSE)",
+  "/0[23]_(INSCRICOES|LISTAS_DE_PRESENCA)/",
+  "COMUNICACAO_ETN/1\\.DESIGN/",
+  "COMUNICACAO_ETN/AUDIOVISUAL/FOTOS/",
+  "/PROJEÇÃO - SINALIZAÇÃO/"
+ ],
+ "regras": [
+  {
+   "caminho": "/Vídeos - Seminário 17_12/",
+   "campos": {
+    "categoria": "Seminário",
+    "territorio": "UFF Praia Vermelha",
+    "competencia": "2026-12",
+    "dataEvento": "2026-12-17",
+    "meta": "M03",
+    "itemIds": [
+     "P7",
+     "A6"
+    ]
+   }
+  },
+  {
+   "caminho": "/SEDE - ENT/IMAGENS - SEDE/",
+   "campos": {
+    "categoria": "Estruturação da Escola",
+    "territorio": "Sede da Escola, Centro",
+    "meta": "M01",
+    "itemIds": [
+     "P1"
+    ]
+   }
+  },
+  {
+   "caminho": "/SEM01_2026-12-17/",
+   "campos": {
+    "categoria": "Seminário",
+    "territorio": "UFF Praia Vermelha",
+    "competencia": "2026-12",
+    "dataEvento": "2026-12-17",
+    "meta": "M03",
+    "itemIds": [
+     "P7",
+     "A6"
+    ]
+   }
+  },
+  {
+   "caminho": "/04_SEMINARIOS_TURISMO_E_INOVACAO/",
+   "campos": {
+    "categoria": "Seminário",
+    "meta": "M03"
+   }
+  },
+  {
+   "caminho": "/META_1_CAPACITACAO",
+   "campos": {
+    "categoria": "Curso para jovens",
+    "meta": "M01"
+   }
+  },
+  {
+   "caminho": "/META_2_QUALIFICACAO",
+   "campos": {
+    "categoria": "Curso para o trade turístico",
+    "meta": "M02"
+   }
+  },
+  {
+   "caminho": "/01_ESTRUTURACAO_DA_ESCOLA/",
+   "campos": {
+    "categoria": "Estruturação da Escola"
+   }
+  }
+ ]
+}

@@ -1,0 +1,903 @@
+{
+ "projeto": {
+  "nome": "Escola Niteroiense de Turismo 4.0",
+  "chave": "etn-turismo",
+  "senha": "Brarte@2026",
+  "api": "",
+  "urlPublica": "",
+  "chamada": "Qualificação e inovação para o turismo de Niterói",
+  "apoio": "Acompanhe as metas, os seminários, as inscrições, a comunicação e as evidências da Escola Niteroiense de Turismo 4.0.",
+  "entrada": "Fotos, vídeos, materiais e metas da Escola Niteroiense de Turismo 4.0.",
+  "descricao": "Painel de acompanhamento da Escola Niteroiense de Turismo 4.0, com metas, seminários, cronograma e evidências.",
+  "parceiros": "Prefeitura de Niterói, NELTUR, Governo Digital e Relacionamento com o Cidadão, Instituto BR, UFF e Faculdade de Turismo e Hotelaria",
+  "fotoAbertura": "1mF2WQT4pGLkzYkoYJJBz8Rxm4bhjPsHX",
+  "legendaAbertura": "Aula inaugural, UFF, 17/12/2026",
+  "logo": "logo_etn.png",
+  "regua": "regua_etn.png",
+  "faixa": "faixa_etn.png"
+ },
+ "rotulos": {
+  "local": {
+   "nome": "local",
+   "plural": "locais",
+   "um": "um local",
+   "todos": "Todos os locais"
+  },
+  "evento": {
+   "nome": "seminário",
+   "plural": "seminários",
+   "todos": "Todos os seminários",
+   "titulo": "O caminho dos seminários",
+   "titulo2": "Seminários realizados",
+   "textoInicio": "Seminários realizados: {eventos}. Fotos no acervo: {fotos}.",
+   "textoLista": "Todas as fotos e os vídeos de cada seminário.",
+   "meta": "M03"
+  },
+  "cronograma": "Cronograma do projeto"
+ },
+ "locais": [
+  "UFF Praia Vermelha",
+  "Sede da Escola, Centro"
+ ],
+ "frentes": [
+  [
+   "Seminários",
+   [
+    "Seminário"
+   ]
+  ],
+  [
+   "Cursos",
+   [
+    "Curso para jovens",
+    "Curso para o trade turístico"
+   ]
+  ],
+  [
+   "Estruturação da Escola",
+   [
+    "Estruturação da Escola"
+   ]
+  ]
+ ],
+ "categoriasEvento": [
+  "Seminário"
+ ],
+ "vinculos": {},
+ "eventos": [
+  {
+   "id": "seminario-01-2026-12-17",
+   "nome": "Aula inaugural e 1º Seminário",
+   "titulo": "Imersão com contexto: tecnologia, memória e turismo",
+   "local": "UFF Praia Vermelha",
+   "data": "2026-12-17",
+   "pasta": "https://drive.google.com/drive/folders/1eH8LBm7SycD8owhf-wSpDoNNj61ku5R7",
+   "capa": "13ytycO06x144079TU3xURy6pDVN78pKl",
+   "etapa": "Aula inaugural e 1º seminário",
+   "nota": "Aula inaugural da Escola Niteroiense de Turismo 4.0. Auditório do Núcleo de Estudos em Biomassa e Gerenciamento de Águas (NAB), Rua Edmundo March, Campus da Praia Vermelha, Niterói, às 8h30."
+  }
+ ],
+ "metas": [
+  {
+   "id": "M01",
+   "grupo": "Formação",
+   "titulo": "Qualificação Profissional de Jovens em Vulnerabilidade",
+   "curto": "Cursos para jovens",
+   "planejado": 5,
+   "indicador": "Número de cursos e vagas para jovens em situação de vulnerabilidade e público interessado: 5 cursos de 40 horas, em 14 turmas, com 250 vagas",
+   "meio": "Listas de matriculados",
+   "prazo": "Inscrições nos meses 3 a 10, aulas nos meses 5 a 11",
+   "situacao": "c",
+   "resumo": "As inscrições foram abertas por edital entre 12/11 e 30/11/2026, com resultado em 14/12/2026, e a sede está em estruturação. O início das capacitações está previsto para 12/01/2027, conforme a planilha de acompanhamento. Próxima comprovação: edital, resultado da seleção e listas de matriculados.",
+   "documentos": [
+    [
+     "1LAPPmuRpvcgb8yiTqZIGoEXI4kt90MxA",
+     "Folder de divulgação dos cursos",
+     "PDF, divulgação das inscrições"
+    ],
+    [
+     "18Ko_EfrBHNh3wW7v3QR6r4AD5W3Ze7ez",
+     "Apresentação do projeto",
+     "PDF, objetivos, metas e cursos"
+    ],
+    [
+     "16aZvRw-8ymnjVJEzpettygqRyXwH15nn",
+     "Divulgação dos cursos para WhatsApp",
+     "Imagem, chamada para inscrições"
+    ],
+    [
+     "https://drive.google.com/drive/folders/10PEZPKMxFZjhrvBiQxwHrF4GzwkDCCNW",
+     "Fotos da sede",
+     "Pasta no Drive"
+    ]
+   ]
+  },
+  {
+   "id": "M02",
+   "grupo": "Formação",
+   "titulo": "Qualificação para Profissionais e Empreendedores do Turismo",
+   "curto": "Cursos para o trade turístico",
+   "planejado": 2,
+   "indicador": "Número de cursos e vagas para profissionais e empreendedores do setor turístico: 2 cursos de 40 horas, em 6 turmas, com 150 vagas",
+   "meio": "Listas de matriculados",
+   "prazo": "Inscrições nos meses 3 a 10, aulas nos meses 5 a 11",
+   "situacao": "c",
+   "resumo": "A chamada para o trade turístico integra o edital de 12/11 a 30/11/2026, com resultado em 14/12/2026. O início das capacitações está previsto para 12/01/2027, conforme a planilha de acompanhamento. Próxima comprovação: edital, resultado da seleção e listas de matriculados.",
+   "documentos": [
+    [
+     "1LAPPmuRpvcgb8yiTqZIGoEXI4kt90MxA",
+     "Folder de divulgação dos cursos",
+     "PDF, divulgação das inscrições"
+    ],
+    [
+     "18Ko_EfrBHNh3wW7v3QR6r4AD5W3Ze7ez",
+     "Apresentação do projeto",
+     "PDF, objetivos, metas e cursos"
+    ],
+    [
+     "16aZvRw-8ymnjVJEzpettygqRyXwH15nn",
+     "Divulgação dos cursos para WhatsApp",
+     "Imagem, chamada para inscrições"
+    ]
+   ]
+  },
+  {
+   "id": "M03",
+   "grupo": "Difusão",
+   "titulo": "Difusão de Conhecimento e Inovação",
+   "curto": "Seminários técnicos",
+   "planejado": 10,
+   "indicador": "Número de seminários sobre turismo e inovação para especialistas e trade turístico de Niterói realizados",
+   "meio": "Fotos, vídeos e listas de presença",
+   "prazo": "Meses 4 a 12, com dois no mês 10",
+   "situacao": "a",
+   "resumo": "O primeiro seminário, que marcou a aula inaugural da Escola, foi realizado em 17/12/2026, no Auditório do NAB, na UFF, com convite, fotos e vídeos. Próxima comprovação: listas de presença deste encontro e registros dos próximos seminários.",
+   "documentos": [
+    [
+     "1Xl5G2juAL2w8D0mTBNSygInhiMyPzpaR",
+     "Convite da aula inaugural e 1º seminário",
+     "PDF, data, local e tema"
+    ],
+    [
+     "https://drive.google.com/drive/folders/1eH8LBm7SycD8owhf-wSpDoNNj61ku5R7",
+     "Fotos do 1º seminário",
+     "Pasta no Drive"
+    ],
+    [
+     "https://drive.google.com/drive/folders/1d3HS7dr8YCwLpKSWeC4d-JGOAjFsdq-y",
+     "Vídeos do 1º seminário",
+     "Pasta no Drive"
+    ]
+   ]
+  }
+ ],
+ "progresso": [
+  {
+   "titulo": "Seminários técnicos realizados",
+   "feito": 1,
+   "previsto": 10,
+   "meta": "M03"
+  },
+  {
+   "titulo": "Cursos para jovens iniciados",
+   "feito": 0,
+   "previsto": 5,
+   "meta": "M01"
+  },
+  {
+   "titulo": "Cursos para o trade turístico iniciados",
+   "feito": 0,
+   "previsto": 2,
+   "meta": "M02"
+  }
+ ],
+ "destaque": {
+  "titulo": "Inscrições recebidas",
+  "rotulo": "Total registrado na planilha de acompanhamento em 02/12/2026",
+  "valor": 370,
+  "partes": [],
+  "fatos": [
+   [
+    7,
+    "cursos previstos no Plano de Trabalho"
+   ],
+   [
+    20,
+    "turmas de 40 horas previstas"
+   ],
+   [
+    400,
+    "vagas previstas no Plano de Trabalho"
+   ]
+  ]
+ },
+ "colunasMapa": null,
+ "gruposCadernos": [],
+ "cadernos": [],
+ "relatorios": [
+  [
+   "18Ko_EfrBHNh3wW7v3QR6r4AD5W3Ze7ez",
+   "Apresentação do projeto"
+  ],
+  [
+   "1LAPPmuRpvcgb8yiTqZIGoEXI4kt90MxA",
+   "Folder de divulgação dos cursos"
+  ],
+  [
+   "1Xl5G2juAL2w8D0mTBNSygInhiMyPzpaR",
+   "Convite da aula inaugural e 1º seminário"
+  ]
+ ],
+ "links": [],
+ "equipe": [],
+ "comunicacao": [
+  {
+   "id": "marca",
+   "titulo": "Identidade visual",
+   "texto": "Logo do projeto em todas as versões, elementos gráficos e estudos de aplicação da marca.",
+   "pasta": "1DdmjBASPZiRHXDsni_MYn96FUK-q2DoP",
+   "itens": [
+    [
+     "1EB9CgSA_t245QYEwgOORgqURGbaB3RUC",
+     "Apresentação da identidade visual",
+     "PDF",
+     ""
+    ],
+    [
+     "153abzVzoJLsd-nCyXrg5Y_WCyG4887aN",
+     "Logo vertical colorida",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "1yqX6N-9rUMZcQxojgn4finWWPniH63KX",
+     "Logo vertical para fundo escuro",
+     "Imagem",
+     "escuro"
+    ],
+    [
+     "10FNGtmNcEGRY4rnYoemORol_P2_EDeKg",
+     "Logo vertical em uma cor",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "16CHgYh-AcT9HZPBhov-5e8VXaLTVMuwj",
+     "Logo vertical branca",
+     "Imagem",
+     "escuro"
+    ],
+    [
+     "12vkdpC5H6NLX5kBDaHu0HnAQg05WAnJU",
+     "Logo horizontal preta",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "1axogC0ZbsAtjRX1ewf20c737lKnWet8J",
+     "Logo horizontal branca",
+     "Imagem",
+     "escuro"
+    ],
+    [
+     "18h3i74i9OSAClf6ZmC8IqapadDihtn8Q",
+     "Logo branca em fundo verde",
+     "Imagem",
+     ""
+    ],
+    [
+     "1FbMM2mJ0gBcKKV_GkmlPd1NZUStoduLx",
+     "Logo branca em fundo azul",
+     "Imagem",
+     ""
+    ],
+    [
+     "1yBQj0LtHDt3o9YAFGb5dQMiUU3JD0gTz",
+     "Logo colorida em fundo azul",
+     "Imagem",
+     ""
+    ],
+    [
+     "1GYQwTh3dXfYxjtFuV8yk83wAC6PCJzW6",
+     "Logo colorida em fundo escuro",
+     "Imagem",
+     ""
+    ],
+    [
+     "1pawAWB8-i5GzzLdSli0pkm1H7cU0Czhd",
+     "Logo branca em fundo escuro",
+     "Imagem",
+     ""
+    ],
+    [
+     "1b1_5aYuyGYmYlrFXZPmCA9HqNbqo4S18",
+     "Logo em uma cor em fundo claro",
+     "Imagem",
+     ""
+    ],
+    [
+     "1tg5K7lyjz9am6sUv4EPRPVNF2bZkXvsM",
+     "Logo colorida em fundo claro",
+     "Imagem",
+     ""
+    ],
+    [
+     "1xnNiYtZ_DhbZIyZFfb6Y-dIgR1K58Kxj",
+     "Estudo de aplicação: camiseta",
+     "Imagem",
+     ""
+    ],
+    [
+     "10jcsdDOZdEwT-3HDUTnq_UUhb-Cgw3Be",
+     "Estudo de aplicação: crachá",
+     "Imagem",
+     ""
+    ],
+    [
+     "1q9CVVn8QAxyzkQu0E4f41CV_dlq98SEm",
+     "Estudo de aplicação: caderno",
+     "Imagem",
+     ""
+    ],
+    [
+     "1MT9XVqIUCN_GRMTzpE5YExJPbRSggSPq",
+     "Estudo de aplicação: garrafa",
+     "Imagem",
+     ""
+    ],
+    [
+     "1tLmqERCqBJq1-nJNtMwDBMiQaRc3wmtz",
+     "Elementos gráficos",
+     "Arquivo editável",
+     ""
+    ],
+    [
+     "1rhlqERbLG91lbOTntr-mtMkqXVS7nTLD",
+     "Elemento gráfico 1",
+     "Imagem, abrir no Drive",
+     "semprevia"
+    ],
+    [
+     "1ytiPpxv5BhUHH40PghIGW6od5HSF9pka",
+     "Elemento gráfico 2",
+     "Imagem, abrir no Drive",
+     "semprevia"
+    ],
+    [
+     "1xYZh0Dd6v_I2zBteWlAl7d0FzvyOF2qT",
+     "Elemento gráfico 3",
+     "Imagem, abrir no Drive",
+     "semprevia"
+    ]
+   ]
+  },
+  {
+   "id": "regua",
+   "titulo": "Régua de parceiros",
+   "texto": "Régua completa e marcas institucionais nas versões colorida, preta e branca.",
+   "pasta": "1aO72nFnI0Xwt6Ao84oEnjDRXe1qPo3wA",
+   "itens": [
+    [
+     "1hYYDOLYml5iOabnkBHKh52b1erQOe8cx",
+     "Régua colorida",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "1BS6iVpY9jt-o69iHHY33krvlgf7fQeZ5",
+     "Régua preta",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "1ciyjzVhVL13GKsXV5EOvikqluS7p2q7y",
+     "Régua branca",
+     "Imagem",
+     "escuro"
+    ],
+    [
+     "17YTIActXBTDDWEKESYDVdEXl7QK5ZsXb",
+     "Régua, todas as versões",
+     "Imagem",
+     "claro"
+    ],
+    [
+     "1zBknzE8peLrFiY4Qo96wn3BKnCnbkzSe",
+     "Régua colorida para impressão",
+     "PDF",
+     ""
+    ],
+    [
+     "1ELBufyV-o04OE-vKg-4w0G0eBl1KJdO5",
+     "Régua preta para impressão",
+     "PDF",
+     ""
+    ],
+    [
+     "1e9dyDSEXSUmttTH8rNVgtESBbvOkQLuS",
+     "Régua branca para impressão",
+     "PDF",
+     ""
+    ],
+    [
+     "1rbyStd_DJAbSsVOGeZO6h5Mpbo52QUAp",
+     "Régua completa para impressão",
+     "PDF",
+     ""
+    ],
+    [
+     "1RquaRjcPiQTO_A7b3DrnER0nhZBm3Sk_",
+     "Marca: Prefeitura de Niterói",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1mbNxHLAzA9kEi-HM_oSiRlO80S00CdEb",
+     "Marca: NELTUR",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1eFa8_fpNA0gsMeqeMEiohJh6dZi5VBsF",
+     "Marca: Governo Digital e Relacionamento com o Cidadão",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1T83Gm_4O3Tf2_UDFahCQ5DOYr3wAkx-q",
+     "Marca: Instituto BR",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1xvPnqSFZGL1tmazxm8Il431MvMWfRBln",
+     "Marca: UFF",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1h5yPn1hxFMtPHzqDPjRZj-v__un2Ck6S",
+     "Marca: Faculdade de Turismo e Hotelaria",
+     "Imagem, versão colorida",
+     "claro"
+    ],
+    [
+     "1v0i7q7OYz0DOtlrHXnu4RlC_Sg8HKoue",
+     "Marca: Prefeitura de Niterói",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "1ZejLp1okzqYwThcn2c-nZCsN5tnNFcUg",
+     "Marca: NELTUR",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "1H6762ZewgAxnbFYMV2P8yAS4UbET4BM4",
+     "Marca: Governo Digital e Relacionamento com o Cidadão",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "1oHOdcubVmGvuXanayVruH5mu_e7xfii_",
+     "Marca: Instituto BR",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "1-1G1KonuUle1UGUlnxomSEyvUXUp54Bv",
+     "Marca: UFF",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "1jPYRSQny4H4kCWRWP0r9l5SHQnEOANDw",
+     "Marca: Faculdade de Turismo e Hotelaria",
+     "Imagem, versão preta",
+     "claro"
+    ],
+    [
+     "10xJABYCbPFRbHHaYtEVvqltuuBwD8EE7",
+     "Marca: Prefeitura de Niterói",
+     "Imagem, versão branca",
+     "escuro"
+    ],
+    [
+     "13gY2ZNGWJWUFB2n2ewuH_Oi7Hnb7k5sl",
+     "Marca: NELTUR",
+     "Imagem, versão branca",
+     "escuro"
+    ],
+    [
+     "1fZITdzkwHvWx_AU9h7ogCS2s69qhTB7N",
+     "Marca: Governo Digital e Relacionamento com o Cidadão",
+     "Imagem, versão branca",
+     "escuro"
+    ],
+    [
+     "1oaCpbrAqpEQn8Vb23wF5ZhxdFj9Cyf2C",
+     "Marca: Instituto BR",
+     "Imagem, versão branca",
+     "escuro"
+    ],
+    [
+     "1SZzygRbS0aVNNZothPhF13y2PGkB5w_H",
+     "Marca: UFF",
+     "Imagem, versão branca",
+     "escuro"
+    ],
+    [
+     "1iHkUpQusUaanETsT1O9Qjf66rKbd1MMX",
+     "Marca: Faculdade de Turismo e Hotelaria",
+     "Imagem, versão branca",
+     "escuro"
+    ]
+   ]
+  },
+  {
+   "id": "digital",
+   "titulo": "Materiais digitais",
+   "texto": "Convite, apresentação e chamada para os cursos.",
+   "pasta": "15_vQJmCHNMojvXa8KYh9VGy7XgkiL23F",
+   "itens": [
+    [
+     "1M1kxRTMVyp2lLvHFY3WM2VqZmlQDgAC-",
+     "Convite da aula inaugural e 1º seminário",
+     "Imagem",
+     ""
+    ],
+    [
+     "1Xl5G2juAL2w8D0mTBNSygInhiMyPzpaR",
+     "Convite para impressão em A4",
+     "PDF",
+     ""
+    ],
+    [
+     "16aZvRw-8ymnjVJEzpettygqRyXwH15nn",
+     "Divulgação dos cursos para WhatsApp",
+     "Imagem",
+     ""
+    ],
+    [
+     "18Ko_EfrBHNh3wW7v3QR6r4AD5W3Ze7ez",
+     "Apresentação do projeto",
+     "PDF",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "redes",
+   "titulo": "Redes sociais",
+   "texto": "Carrosséis e imagens de perfil preparados para os canais do projeto.",
+   "pasta": "1tA__IgOaJOzKFM9ApMdnzM0KZoYLIHHq",
+   "itens": [
+    [
+     "1zXrTevAzyVjmIRAR3Et7BdSqXEMgCzco",
+     "Números do projeto, card 1",
+     "Imagem, post de 03/09/2026",
+     ""
+    ],
+    [
+     "16COoQzfA7dpR8uy-Sc8pQpRNlNMdKPH9",
+     "Números do projeto, card 2",
+     "Imagem, post de 03/09/2026",
+     ""
+    ],
+    [
+     "187Iwl31fRiJ03XAanZ4ySsJ63ZJzdF0p",
+     "Números do projeto, card 3",
+     "Imagem, post de 03/09/2026",
+     ""
+    ],
+    [
+     "1O3ITyAkEVAZEMd0gH5kaHMoaeyBvvGGL",
+     "Números do projeto, card 4",
+     "Imagem, post de 03/09/2026",
+     ""
+    ],
+    [
+     "1FVTfbYgpOwN57rFncZ4vhl9GTYWKOvjf",
+     "Números do projeto, card 5",
+     "Imagem, post de 03/09/2026",
+     ""
+    ],
+    [
+     "1aEIsV5ApfoUQE45-ll1YwrFFhAC-_dFd",
+     "Apresentação da Escola, card 1",
+     "Imagem",
+     ""
+    ],
+    [
+     "1tatwwqLPvqLlAU7pDQtHLejEuocRBOrl",
+     "Apresentação da Escola, card 2",
+     "Imagem",
+     ""
+    ],
+    [
+     "18NMSLxeg69G1QZniFfK7WCjD7b8Cvogz",
+     "Apresentação da Escola, card 3",
+     "Imagem",
+     ""
+    ],
+    [
+     "1vi4N83iFw0pVqWv8BFbkjNtcLQLC8Owy",
+     "Apresentação da Escola, card 4",
+     "Imagem",
+     ""
+    ],
+    [
+     "1asdS5cVmV-2i2K9p8ge45rIP89Nc97s1",
+     "Apresentação da Escola, card 1",
+     "Imagem, primeira versão",
+     ""
+    ],
+    [
+     "1DFaYtuHY5m1HxkLyE_QZw05AZS8Rm71o",
+     "Apresentação da Escola, card 2",
+     "Imagem, primeira versão",
+     ""
+    ],
+    [
+     "1hDUWwjUGLkOUYxfT8m0xRl-cIzVMFSs5",
+     "Apresentação da Escola, card 3",
+     "Imagem, primeira versão",
+     ""
+    ],
+    [
+     "1xdnaD5l3ddR3Ed_tnc-YvAeVN9VvbOM0",
+     "Apresentação da Escola, card 4",
+     "Imagem, primeira versão",
+     ""
+    ],
+    [
+     "10bX3KzhY4eSly_epIWToHRUH2-u7zo4m",
+     "Apresentação da Escola, card 5",
+     "Imagem, primeira versão",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "impressos",
+   "titulo": "Impressos e uniformes",
+   "texto": "Banner, folhetos, adesivos, camisas, crachá e cordão.",
+   "pasta": "1QARnAoDp4LxOdyrEl8dCVcfFBSdzAR78",
+   "itens": [
+    [
+     "1n8euKiqX8xzMh1wCJ87tU3gOwsx_LmyP",
+     "Banner 90 x 120 cm, simulação",
+     "Imagem",
+     ""
+    ],
+    [
+     "1YelfWNgwpSTlxLw7XWLHtYr3BdQiPU7z",
+     "Banner 90 x 120 cm",
+     "PDF",
+     ""
+    ],
+    [
+     "1xr03xSZNLV0C3ZiIGbHizhoJs6ZuCQlc",
+     "Flyer 10 x 15 cm, simulação",
+     "Imagem",
+     ""
+    ],
+    [
+     "1K6PlBf4eLpzH2zZiVmxsWqz9pYrbKRM5",
+     "Flyer 10 x 15 cm",
+     "PDF",
+     ""
+    ],
+    [
+     "1LAPPmuRpvcgb8yiTqZIGoEXI4kt90MxA",
+     "Folder dos cursos, 15 x 21 cm",
+     "PDF",
+     ""
+    ],
+    [
+     "1QTxfdmTfikPbxjuiteUGxiEAxdiKBhlN",
+     "Adesivo de coluna",
+     "PDF",
+     ""
+    ],
+    [
+     "1U-mZBxQaWMdGyM2aflWfCDqeHgh4Kgzo",
+     "Adesivo de parede, logo azul",
+     "PDF",
+     ""
+    ],
+    [
+     "1cLf2s8MJZLkwh5BWDSpts_pYoSsuqS-7",
+     "Adesivo de parede, logo branca",
+     "PDF",
+     ""
+    ],
+    [
+     "1_gfbLhi1TbHKZXlMkEv4HcnEBivSxyC5",
+     "Camisa polo, simulação",
+     "Imagem",
+     ""
+    ],
+    [
+     "14CjUFUq8MeGkGAtjOBlUezBjsjVgwML2",
+     "Camisa polo, logos",
+     "PDF",
+     ""
+    ],
+    [
+     "1kL5Xi8A6HF-t6euRO7RHFjNwbTxNdSYP",
+     "Camisa polo, cor de referência",
+     "PDF",
+     ""
+    ],
+    [
+     "1sZ7qIxRcvFKzJYLsfRSrP3wYbiD4biZ9",
+     "Crachá, simulação",
+     "Imagem",
+     ""
+    ],
+    [
+     "1khS43gk2EXgrla0GS7xIf8hUOk6RCZKA",
+     "Crachá",
+     "PDF",
+     ""
+    ],
+    [
+     "1wd4siivLHTPIQBWuozcZdqKi58OBi5oY",
+     "Cordão de crachá",
+     "PDF",
+     ""
+    ],
+    [
+     "1E9NOzxjOHU1vaU79jpq0Mt0EqaLvwCwF",
+     "Camiseta, simulação",
+     "Imagem, versão anterior",
+     ""
+    ],
+    [
+     "1OCzak8crp993JOnXrDgwxJvPy6sMu2Ma",
+     "Camiseta azul, frente e costas",
+     "Imagem, versão anterior",
+     ""
+    ],
+    [
+     "1CTbvL4bfwISrJXUxUmKIO5P8yjfjlscg",
+     "Camiseta azul",
+     "PDF, versão anterior",
+     ""
+    ],
+    [
+     "13NUfZblE1A4VcZb6XJEt3XbgA5L6jmpe",
+     "Adesivo de coluna",
+     "Arquivo editável",
+     ""
+    ],
+    [
+     "1GxACOUNg-ufBGBQif9OtZ96Qib2N8PNk",
+     "Adesivo de parede",
+     "Arquivo editável",
+     ""
+    ],
+    [
+     "1pbRct7rprJGamCX6mqpUCK7INKMGS_oP",
+     "Crachá",
+     "Arquivo editável",
+     ""
+    ],
+    [
+     "1yJlUjShot46AolyfUOQ-8LEVGM0v8-bC",
+     "Cordão de crachá",
+     "Arquivo editável",
+     ""
+    ]
+   ]
+  },
+  {
+   "id": "sinalizacao",
+   "titulo": "Sinalização da sede",
+   "texto": "Projeções digitais do projeto de ambientação. As imagens simulam o resultado previsto e não são fotos da obra concluída.",
+   "pasta": "10yvrJjz4omyl2MUt1CVgJ-B_0nkNyHcv",
+   "itens": [
+    [
+     "17RM01SrbS2w_1_0SMTEoNQxNPzmAmvZL",
+     "Recepção",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1_EUBAGs2QawImRk1MfJ6kKiSfx9KNYWb",
+     "Sala de aula",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1_snl1Pg6WmoeXxyxlCk5yESsPYuFvEPI",
+     "Sala com parede azul",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1q1jTPdmzfPUebMJVjTEst7uS1Om8ytDT",
+     "Sala com parede branca",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1y8x04f436UUEYKzSatK0WtqMV7g2Li1c",
+     "Parede externa do hall",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1GCZIMF-NYAd5uR6YTL17frnFP5vWyNh6",
+     "Parede lateral da sala 1",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1w-MOVha7HBU_SX_cureAgEHC9nq6Ru7w",
+     "Parede de entrada",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1LSAlw1Nr2meMZGvp9XH2TxxxhPSKOCFC",
+     "Parede azul-marinho",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1SIL9DsQ8R1BaLTgg2Q23TpwqDVDBPvq9",
+     "Pilar central",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1Jj5vzb_q9UCw7oejuYZKdmRYQ9EGu-pC",
+     "Antes e projeto: recepção",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1PUH7wo565SW46tmMrEcOy_yKhJPEyZJ6",
+     "Antes e projeto: sala de aula 1",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1pviEpedH5pj6P1muDY_ivqeqWmd89XUi",
+     "Antes e projeto: parede azul, sala 1",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1JUkui2GBnRwK9ufN9NMbC3gXOE1Z5Ow2",
+     "Antes e projeto: parede branca, sala 1",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1gRbFVPC34X0PAi4HSFMjS7p_QcclYNvT",
+     "Antes e projeto: parede de entrada",
+     "Imagem, projeção",
+     ""
+    ],
+    [
+     "1ZdY7DAmdObBvTcQLrIvknZpZGMx5j7ph",
+     "Antes e projeto: lateral da sala 1",
+     "Imagem, projeção",
+     ""
+    ]
+   ]
+  }
+ ],
+ "comunicacaoDestaques": [
+  "1M1kxRTMVyp2lLvHFY3WM2VqZmlQDgAC-",
+  "1zXrTevAzyVjmIRAR3Et7BdSqXEMgCzco",
+  "1LAPPmuRpvcgb8yiTqZIGoEXI4kt90MxA",
+  "1n8euKiqX8xzMh1wCJ87tU3gOwsx_LmyP",
+  "1_gfbLhi1TbHKZXlMkEv4HcnEBivSxyC5",
+  "16aZvRw-8ymnjVJEzpettygqRyXwH15nn"
+ ]
+}
